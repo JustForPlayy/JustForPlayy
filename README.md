@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm Michele! 👋
 
-<!--
-**JustForPlayy/JustForPlayy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+* 📍 Based in Italy
+* 💡 I know a bit of everything, expert in nothing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+* I love exploring new technologies, languages, and tools, without limiting myself to just one field I’m also passionate about PC hardware and building or optimizing computers.  
+---
+
+### 💻 Languages
+<img align="left" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+<img align="left" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+<img align="left" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+
+<br>
+
+---
+
+## ⚒️ Skills
+- Basic networking and infrastructure  
+- Automation and scripting  
+- PC hardware: building, troubleshooting, and optimizing  
+
+*(And much more…)*  
+
+---
